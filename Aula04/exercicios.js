@@ -101,7 +101,8 @@ for (let i = 1; i <= 10; i++) {
 console.log(numero + " x " + i + " = " + (numero * i));
 }
 }
-tabuada(5);
+console.log("\n Tabuada do 5:");
+Tabuada (5)
 
 
 // execício 14
@@ -121,3 +122,45 @@ return "Número 27 encontrado!";
 }
 }
 console.log(encontrar27());
+
+
+// exercício 16
+function somarPares(limite) {
+let soma = 0;
+for (let i = 1; i <= limite; i++) {
+if (i % 2 === 0) {
+soma += i;
+}
+}
+return soma;
+}
+console.log(somarPares(10));
+
+
+// exercício 17
+function contarImpares() {
+let contador = 0;
+for (let i = 1; i <= 10; i++) {
+if (i % 2 !== 0) {
+contador++;
+}
+}
+return contador;
+}
+console.log(contarImpares());
+
+
+// exercício 18
+function media(a, b) {
+return (a + b) / 2;
+}
+console.log(media(8, 6));
+
+
+// exercício 19
+function quadrado(numero) {
+return numero * numero;
+}
+console.log(quadrado(4));
+
+
